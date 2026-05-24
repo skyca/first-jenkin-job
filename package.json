@@ -1,0 +1,20 @@
+{
+  "name": "first-jenkin-job",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {  "tests-headless": "npx playwright test",
+    "tests-headed": "npx playwright test --headed",
+    "test-tag-headless": "npx playwright test --grep @tagName",
+    "test-tag-headed": "npx playwright test --grep @sep1 --headed",
+    "test-smoke": "npx playwright test --grep @smoke",
+    "report": "npx playwright show-report"},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1"
+  }
+}
